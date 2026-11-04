@@ -31,7 +31,7 @@ python ic_remote.py doctor
 Windows 默认配置路径为 `%USERPROFILE%/Documents/Codex/DevTools/config/ic-remote/lab.json`；
 其他系统为 `~/.config/ic-remote/lab.json`。可以在操作前指定 `--config PATH`。
 
-为了无交互运行，专用私钥不设口令；Windows 上收紧到当前用户的文件 ACL，其他系统为 0600。
+为了无交互运行，专用私钥不设口令；Windows 上收紧文件 ACL，保留当前用户、系统和管理员权限，其他系统为 0600。
 它是持久登录凭据，不得提交或分享。公钥保存在私钥同名 `.pub` 文件中。
 
 `authorize` 通过你当前账号的 SSH 登录，将这一条公钥加入 `~/.ssh/authorized_keys`，重复执行不重复添加。
