@@ -1,0 +1,9 @@
+{
+  "host": "lab-server.example",
+  "user": "student",
+  "port": 22,
+  "root": "/home/student/ic-project",
+  "key_file": "C:/path/outside/repository/id_ed25519_ic_remote",
+  "remote_python": "/usr/bin/python3",
+  "environment": {}
+}

@@ -1,0 +1,9 @@
+{
+  "client_python": "3.12",
+  "development_python": "3.12.14",
+  "remote_python_minimum": "3.6",
+  "python_dependencies": [],
+  "transport": "system OpenSSH ssh and ssh-keygen",
+  "remote_requirements": ["SSH server", "Python 3.6 or newer"],
+  "installation": "No pip installation; run ic_remote.py directly"
+}
